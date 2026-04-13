@@ -1,0 +1,3 @@
+# Add Python package requirements here if you need extra Airflow providers
+# Example:
+# apache-airflow-providers-postgres

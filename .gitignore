@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Airflow
+logs/
+airflow.cfg
+unittests.cfg
+*.log
+*.db
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+*.tar
+
+# Local generated data
+hdfs/
